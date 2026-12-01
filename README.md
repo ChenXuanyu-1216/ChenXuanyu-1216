@@ -12,6 +12,6 @@ Software Engineering Student in WZBC
 ## Featured Projects
 
 - Intelligent Outline Generator for Classroom PPT Photos
-- Evidence-Map
 - Pre-FoG Prediction Research
 - Source Trace skill
+- DailyBoss
